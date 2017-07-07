@@ -46,3 +46,58 @@ Analyse für Makeup API
 https://picload.org/view/rpldlclw/poc.png.html
 
 
+
+# Topic Modellierung
+
+kommt...
+
+
+
+# UseCase Dienstnutzer
+
+**Fall 1:** Rezensionen für Highlighter suchen
+
+kommt...
+
+
+**Fall 2:** Rezension für einen Lippenstift schreiben
+
+kommt...
+
+
+**Fall 3:** Rezensionen sortieren nach z.B. Beste Bewertung
+
+kommt...
+
+
+
+# Dokumentation des Prozesses:
+
+
+##Beschreibung des Vorgehens
+
+war im dreier team.. aufgelöst...
+
+
+##Irrwege
+
+was haben wir alles falsch gemacht, was ist bei mir schief gelaufen..
+
+
+##kritische Reflexion - Erreichen und Nicht-Erreichen in einem Fazit
+
+das und das haben wir geschafft, das und das haben wir nicht geschafft
+
+
+##Arbeitsmatrix
+meine gruppe nennen mit matrix prozentual und dann bei mir allein wieter machen.
+
+
+
+
+## was fehlt noch:
+Überschrift Dienstgeber
+* Überlegung zur Definition der Ressourcen (wieso habe ich die Sachen so genannt)
+* Alternativen die betrachten worden sind (zb war vorher Bewertung, jetzt Rezension)
+* Beschreibung der Funktionalität ggf. Anwendungslogik (funktion ist suche nach make up produkten und bewertungen)
+* Datenstruktur (wie sehen meine punkte aus (id, brand, name, price, description) 
