@@ -1,4 +1,4 @@
-![](https://picload.org/thumbnail/rpldlclw/poc.jpg)# Exposé
+# Exposé
 
 **Problemszenario:** Sarah geht am Wochenende auf die Hochzeit ihrer besten Freundin und braucht ein perfektes MakeUp. Dafür sucht sie nach Informationen für die besten MakeUp Produkte. Sie möchte gern hierzu die Meinung anderer Benutzer dieser Produkte einholen.
 
@@ -43,3 +43,6 @@ Analyse für Makeup API
 # Proof of Concept
 
 ![](https://picload.org/thumbnail/rpldlclw/poc.jpg)
+https://picload.org/view/rpldlclw/poc.png.html
+
+
