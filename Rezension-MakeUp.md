@@ -42,4 +42,5 @@ Analyse für Makeup API
 
 # Proof of Concept
 
-![](https://picload.org/view/rpldlclw/poc.png.html)
+(https://picload.org/view/rpldlclw/poc.png.html)
+
