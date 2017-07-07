@@ -24,4 +24,22 @@
 
 |Ressource|HTTP-Methode|Semantik|Content-Type (req)|Content-Type (res)|HTTP-Status Code|
 |-----|-----|-----|-----|-----|-----|
-|/products|GET|listet alle Produkte|app
+|/products|GET|listet alle Produkte|application/json|
+
+
+
+# Externer Webservice
+
+Analyse für Makeup API
+
+* **Ziel:** Nach Makeup-Produkten suchen
+* **Bereitstellung folgender Daten:** Produktdaten
+* **Funktionen:** Produkte filtern, Produkte suchen. Produkte kommentieren
+* **Zugrunde liegendes Datenmodell:** Json
+* **Sonstige Anmerkungen:** Keine
+
+
+
+# Proof of Concept
+
+![](https://picload.org/view/rpldlclw/poc.png.html)
