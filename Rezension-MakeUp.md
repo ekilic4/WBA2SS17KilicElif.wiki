@@ -24,3 +24,4 @@
 
 |Ressource|HTTP-Methode|Semantik|Content-Type (req)|Content-Type (res)|HTTP-Status Code|
 |-----|-----|-----|-----|-----|-----|
+|/products|GET|listet alle Produkte|app
