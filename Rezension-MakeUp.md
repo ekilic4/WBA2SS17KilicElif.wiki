@@ -101,3 +101,11 @@ meine gruppe nennen mit matrix prozentual und dann bei mir allein wieter machen.
 * Alternativen die betrachten worden sind (zb war vorher Bewertung, jetzt Rezension)
 * Beschreibung der Funktionalität ggf. Anwendungslogik (funktion ist suche nach make up produkten und bewertungen)
 * Datenstruktur (wie sehen meine punkte aus (id, brand, name, price, description) 
+* Überlegungen zu Datenstruktur ( vllt. wieso ich brand so genannt habe  oder so?!)
+* Beschreibung der Funktionalität die aus Zeitmangel nicht umgesetzt werden konnte
+
+Überschrift Dienstnutzer
+* Beschreibung der Funktionalität ggf. Anwendungslogik (vllt. SRP-Analyse)
+* Datenstruktur
+* Asynchron implementierte Teile und die Begründng dazu (ist die Topic Modellierung)
+* Beschreibung der Funktionalität die aus Zeitmangel nicht umgesetzt werden konnte
