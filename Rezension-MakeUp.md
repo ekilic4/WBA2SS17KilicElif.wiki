@@ -1,9 +1,15 @@
-# Exposé
+# Das Projekt
+
+### Projektumfeld
+Im Modul "Web-basierte Anwendung 2: Verteilte Systeme" bestand zu Beginn eine Gruppenarbeit mit Baris Kabacali, Sebastian Kind und mir, Elif Zehra Kilic. Diese löste sich auf und ich, Elif, führe dieses Projekt weiter. Die Bearbeitungen des Projektes finden statt in den Räumlichkeiten der TH Köln in Gummersbach und in der Uni Bremen in Bremen. Protokolliert wird alles im GitHub und benutzt werden unterstützende Programme, wie Atom und Postman.
 
 
-**Problemszenario:** Sarah geht am Wochenende auf die Hochzeit ihrer besten Freundin und braucht ein perfektes MakeUp. Dafür sucht sie nach Informationen für die besten MakeUp Produkte. Sie möchte gern hierzu die Meinung anderer Benutzer dieser Produkte einholen.
 
-**Lösungsansatz:** In der Applikation findet sie alle notwendigen MakeUp-Rezensionen. Dort kann sie die gewünschten Beauty-Produkte aufrufen und ihre Bewertungen durchlesen.
+### Exposé
+
+**Problemszenario:** Sarah geht am Wochenende auf die Hochzeit ihrer Freundin und braucht dafür ein perfektes MakeUp. Da es so viele verschiedene Marken und Versionen von allen Produkten gibt, weiß sie nicht, welche sie kaufen soll und welche am besten sind. Ihre Freundin kann sie nicht um Rat frage, da sie sich sehr selten und sehr wenig schminkt. Sie braucht also Informationen zu den Produkten, die sie in Erwägung zieht und hofft auf Hilfe im Internet.
+
+**Lösungsansatz:** In der Applikation findet sie Rezensionen zu allen Beauty-Produkten. Dort kann sie die gewünschten Beauty-Produkte aufrufen und ihre Rezensionen durchlesen. Frauen und Männer schreiben dort ihre Erfahrungen zu den jeweiligen Artikeln. Durch diese Stellungnahmen kann Sarah sich ein Bild verschaffen und danach entscheiden.
 
 
 
