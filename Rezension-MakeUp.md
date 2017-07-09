@@ -1,12 +1,15 @@
 # Exposé
 
+
 **Problemszenario:** Sarah geht am Wochenende auf die Hochzeit ihrer besten Freundin und braucht ein perfektes MakeUp. Dafür sucht sie nach Informationen für die besten MakeUp Produkte. Sie möchte gern hierzu die Meinung anderer Benutzer dieser Produkte einholen.
 
 **Lösungsansatz:** In der Applikation findet sie alle notwendigen MakeUp-Rezensionen. Dort kann sie die gewünschten Beauty-Produkte aufrufen und ihre Bewertungen durchlesen.
 
 
 
+
 # SRP-Analyse (Single Responsibility Principle Analyse)
+
 
 * listet alle Produkte
 * erstellt neues Produkt
@@ -20,15 +23,21 @@
 
 
 
+
 # REST-Spezifikation
+
 
 |Ressource|HTTP-Methode|Semantik|Content-Type (req)|Content-Type (res)|HTTP-Status Code|
 |-----|-----|-----|-----|-----|-----|
-|/products|GET|listet alle Produkte|application/json|
+| /products | GET | listet alle Produkte | application/json | application/json | OK 200 InternalError 500 |
+| /products | POST | erstellt neues Produkt | application/json | application/json | CREATED 201
+Bad request 400 |
+
 
 
 
 # Externer Webservice
+
 
 Analyse für Makeup API
 
@@ -40,46 +49,48 @@ Analyse für Makeup API
 
 
 
+
 # Proof of Concept
+
 
 ![](https://picload.org/thumbnail/rpldlclw/poc.jpg)
 https://picload.org/view/rpldlclw/poc.png.html
 
 
 
+
 # Topic Modellierung
 
+
 kommt...
+
 
 
 
 # UseCase Dienstnutzer
 
+
 **Fall 1:** Rezensionen für Highlighter suchen
-
 kommt...
-
 
 **Fall 2:** Rezension für einen Lippenstift schreiben
-
 kommt...
-
 
 **Fall 3:** Rezensionen sortieren nach z.B. Beste Bewertung
-
 kommt...
+
 
 
 
 # Dokumentation des Prozesses:
 
 
-##Beschreibung des Vorgehens
+## Beschreibung des Vorgehens
 
 war im dreier team.. aufgelöst...
 
 
-##Irrwege
+## Irrwege
 
 was haben wir alles falsch gemacht, was ist bei mir schief gelaufen..
 
@@ -89,7 +100,8 @@ was haben wir alles falsch gemacht, was ist bei mir schief gelaufen..
 das und das haben wir geschafft, das und das haben wir nicht geschafft
 
 
-##Arbeitsmatrix
+## Arbeitsmatrix
+
 meine gruppe nennen mit matrix prozentual und dann bei mir allein wieter machen.
 
 
