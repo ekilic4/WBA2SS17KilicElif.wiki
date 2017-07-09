@@ -104,11 +104,13 @@ kommt...
 * **products:** Da es sich bei mir um Beauty-Produkte handelt, habe ich die Produkte "products" genannt
 * **review:** Da es sich bei mir um Beauty-Produkt Rezensionen handelt, habe ich die Bewertungen "review" genannt.
 * **id:** Da es bei mir verschiedene Produkte gibt, bekommt jedes Artikel eine Kennzeichnung durch "id"
+* **revid:** Da es bei mir verschiedene Produkte gibt mit verschiedenen Rezensionen, bekommt jede Rezension eine Kennzeichnung durch "revid"
 
 ### Alternativen die betrachten worden sind
 * **products:** alternativ wurde hier "beauproducts" in Betracht gezogen, es entstanden aber immer wieder Rechtschreibfehler und Sprachfehler. Die Bedeutung war für eine Zweite Person zu Beginn nicht klar. Zeitsparender war es daher statt "beauproducts" nur "products" zu nehmen
 * **review:** alternativ wurde hier "rating" in Betracht gezogen, doch dies passt nicht in die Beauty-Branche.
 * **Rezensionen:** alternativ wurde "Bewertungen" in Betracht gezogen, "Rezensionen" klingt aber förmlicher und passt besser in die Beauty-Branche
+* **revid:** alternativ wurde wurde "reviewid" in Betracht gezogen, "revid" ist aber zeitsparender.
 
 ### Beschreibung der Funktionalität ggf. Anwendungslogik
 
