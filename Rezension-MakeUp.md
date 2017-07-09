@@ -98,10 +98,9 @@ kommt...
 |Fall 1|Rezensionen suchen|
 |-----|-----|
 |actor|Benutzer|
-|main flow| 
-1. Der Benutzer klickt hierfür auf das dafür vorgesehene Suchfeld 
-2. Der Benutzer gibt den Namen oder falls vorhanden die ID des gesuchten Artikels ein 
-3. Der Benutzer findet, falls Rezensionen geschrieben wurden, alle Rezensionen zum Artikel|
+|main flow|1. 1. Der Benutzer klickt hierfür auf das dafür vorgesehene Suchfeld 
+1. 2. Der Benutzer gibt den Namen oder falls vorhanden die ID des gesuchten Artikels ein 
+1. 3. Der Benutzer findet, falls Rezensionen geschrieben wurden, alle Rezensionen zum Artikel|
 |End|Rezensionen suchen|
 
 
