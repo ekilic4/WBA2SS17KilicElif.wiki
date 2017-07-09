@@ -15,7 +15,7 @@
 * erstellt neues Produkt
 * listet ein bestimmtes Produkt auf
 * listet Rezensionen eines bestimmten Produktes auf
-* erstellt die Rezenson für ein bestimmtes Produkt
+* erstellt die Rezension für ein bestimmtes Produkt
 * löscht alle Rezension für ein bestimmtes Produkt
 * listet eine Rezension für ein bestimmtes Produkt
 * aktualisiert die Rezension für ein bestimmtes Produkt
@@ -29,10 +29,15 @@
 
 |Ressource|HTTP-Methode|Semantik|Content-Type (req)|Content-Type (res)|HTTP-Status Code|
 |-----|-----|-----|-----|-----|-----|
-| /products | GET | listet alle Produkte | application/json | application/json | OK 200 InternalError 500 |
-| /products | POST | erstellt neues Produkt | application/json | application/json | CREATED 201 Bad request 400 |
-
-
+|/products|GET|listet alle Produkte|application/json|application/json|OK 200 InternalError 500|
+|/products|POST|erstellt neues Produkt|application/json|application/json|CREATED 201 Bad request 400|
+|/products/:id|GET|listet ein bestimmtes Produkt auf|application/json|application/json|OK 200 Not found 404|
+|/products/:id/reviews|GET|listet Rezensionen eines bestimmten Produktes auf|application/json|application/json|OK 200 Not found 404|
+|/products/:id/reviews|POST|erstellt die Rezension für ein bestimmtes Produkt|application/json|application/json|CREATED 201 Bad request 400|
+|/products/:id/reviews|DELETE|löscht alle Rezension für ein bestimmtes Produkt|application/json|application/json|OK 200 Not found 404|
+|/products/:id/reviews/:revid|GET|listet eine Rezension für ein bestimmtes Produkt|application/json|application/json|OK 200 Not found 404|
+|/products/:id/reviews/:revid|PUT|aktualisiert die Rezension für ein bestimmtes Produkt|application/json|application/json|OK 200 Bad request 400|
+|/products/:id/reviews/:revid|DELETE|löscht eine Rezension eines bestimmten Produktes|application/json|application/json|OK 200; N. f. 404|
 
 
 # Externer Webservice
