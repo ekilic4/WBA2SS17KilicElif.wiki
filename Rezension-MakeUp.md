@@ -30,8 +30,7 @@
 |Ressource|HTTP-Methode|Semantik|Content-Type (req)|Content-Type (res)|HTTP-Status Code|
 |-----|-----|-----|-----|-----|-----|
 | /products | GET | listet alle Produkte | application/json | application/json | OK 200 InternalError 500 |
-| /products | POST | erstellt neues Produkt | application/json | application/json | CREATED 201
-Bad request 400 |
+| /products | POST | erstellt neues Produkt | application/json | application/json | CREATED 201 Bad request 400 |
 
 
 
