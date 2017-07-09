@@ -40,8 +40,9 @@
 |/products/:id/reviews/:revid|DELETE|löscht eine Rezension eines bestimmten Produktes|application/json|application/json|OK 200; N. f. 404|
 
 **HTTP Statuscodes**
+
 |Statuscode|Bedingung|
-|----|----|
+|-----|-----|
 |200 OK|Anfrage wurde erfolgreich bearbeitet|
 |201 Created|Anfrage wurde erfolgreich bearbeitet, die angeforderte Ressource wurde erstellt|
 |400 Bad request|Die Anfrage-Nachricht war fehlerhaft aufgebaut|
