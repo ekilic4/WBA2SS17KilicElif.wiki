@@ -43,7 +43,7 @@
 # Externer Webservice
 
 
-Analyse für Makeup API
+### Analyse für Makeup API
 
 * **Ziel:** Nach Makeup-Produkten suchen
 * **Bereitstellung folgender Daten:** Produktdaten
@@ -86,6 +86,30 @@ kommt...
 
 
 
+# Dienstgeber
+
+### Überlegung zur Definition der Ressourcen
+* **products:** Da es sich bei mir um Beauty-Produkte handelt, habe ich die Produkte "products" genannt
+* **review:** Da es sich bei mir um Beauty-Produkt Rezensionen handelt, habe ich die Bewertungen "review" genannt.
+* **id:** Da es bei mir verschiedene Produkte gibt, bekommt jedes Artikel eine Kennzeichnung durch "id"
+
+### Alternativen die betrachten worden sind
+* **products:** alternativ wurde hier "beauproducts" in Betracht gezogen, es entstanden aber immer wieder Rechtschreibfehler und Sprachfehler. Die Bedeutung war für eine Zweite Person zu Beginn nicht klar. Zeitsparender war es daher statt "beauproducts" nur "products" zu nehmen
+* **review:** alternativ wurde hier "rating" in Betracht gezogen, doch dies passt nicht in die Beauty-Branche.
+* **Rezensionen:** alternativ wurde "Bewertungen" in Betracht gezogen, "Rezensionen" klingt aber förmlicher und passt besser in die Beauty-Branche
+
+### Beschreibung der Funktionalität ggf. Anwendungslogik
+
+Die Funktion ist die Suche Nach MakeUp-Produkten, die bereits genutzt und bewertet wurden. Viele Frauen wissen nicht, welches z.B. MakeUp denn wirklich gut ist bei so vielen verschiedenen Marken. Da vertrauen sie auf die Erfahrungen und Rezensionen anderer Frauen.
+
+### Beschreibung der Funktionalität, die aus Zeitmangel nicht umgesetzt werden konnte
+
+Die Funktionen wie z.B. das Anlegen oder Löschen neuer Produkte konnte aus Zeitmangel nicht umgesetzt werden.
+Diese Funktion ist aber nicht unbedingt notwendig, da genügend Produkte enthalten sind.
+
+
+
+
 # Dokumentation des Prozesses:
 
 
@@ -94,18 +118,18 @@ kommt...
 Zu Beginn des Moduls war ich auf der Suche nach einem Team, da meine bisherigen Kommilitoninnen für Gruppenarbeiten dieses Modul erst nächstes Jahr machen möchten. Nach Absprache mit Herrn Fischer wurde ich einem bestehendem Zweier-Team zugeteilt. Demnach war ich in einem Dreier-Team mit Baris Kabacali und Sebastian Kind. Ich kontaktierte die beiden per Mail und wir gründeten eine Whatsapp-Gruppe für WBA II. Die Kommunikation lief nicht so gut. Ich musste den beiden immer wieder schreiben bis eine Antwort kam. Für die ersten beiden Aufgaben hat die Motivation noch gereicht, doch dann kamen immer wenigere Antworten von den beiden. Für den zweiten Termin war Baris und ich verabredet per Skype. Abgemacht war Meeting 14 Uhr, um 15 Uhr ca. teilte er mir erst mit, dass er doch keine Zeit hätte und es einfach selber machen würde. Ich wurde wieer nicht mit einbezogen. Nach einiger Zeit fragte ich, ob und wann wir uns denn treffen könnten für die weiteren Aufgaben und Abgaben. Sie hatten keine Zeit, wenn überhaupt denn eine Antwort kam. Nachdem wir es versäumt hatten zwei Abgaben zu machen und ich mehrmals fragte, wann und wie wir die nächste Aufgabe machen (ohne Antwort) fragte ich sie, ob sie denn dieses Modul wirklich abschließen wollen würden. Es kam ein "ja natürlich will ich das" aber keine Antwort auf die vorherigen Texte, wie wir denn weiter vorgehen sollen. Als ich dann keine Lust mehr hatte denen hinterher zu schreiben, bat ich die beiden um eine ehrliche Aussage drüber, ob sie dieses Modul wirklich abschließen wollen würden. Ich sagte, dass ich es nicht schlimm finden würde, ich wollte nämlich nur eine ganz klare Antwort. Die Antwort war wieder mal nicht klar ausgedrückt aber sie meinten, dass der Code wohl sehr schwierig wäre und wir seit langem nichts mehr hochgeladen hätten. Da war für mich klar: ich muss mit Herrn Fischer reden und allein weiter machen. Nach dem Gespräch mit dem Professor und meiner Mentorin habe ich beschlossen, deren Grundidee eine Logisik-App zu entwerfen fallen zu lassen und mich für eine Rezension für MakeUp-Produkte entschieden. Keine Zeit zu verlieren, daher direkt an die Arbeit gemacht. Durch Kommilitonen der TH und einen Freund in Bremen habe ich in 1 Woche sehr viel nachgeholt und alles nachträglich abgearbeitet. Angefangen mit der Grundidee, dem Schreiben der Dokumente hier und dem Programmieren für meine Rezension.
 
 
-## Irrwege
+### Irrwege
 
 Angefangen mit der fehlgeschlagenen Kommunikation in der Gruppe, kamen die ganzen anderen Probleme. Zeitdruck, Nicht-erledigen-können der Aufgaben und Anforderungen. Vieles lief leider schief. 
 Nachdem ich alleine weiter gemacht habe, ist das größte Problem natürlich die Zeit und das Maß an Umfang. Schwierig war es für mich alles allein noch einmal durchzugehen und nachzuarbeiten, alles wieder ermitteln zu müssen.
 
 
-##kritische Reflexion - Erreichen und Nicht-Erreichen in einem Fazit
+### kritische Reflexion - Erreichen und Nicht-Erreichen in einem Fazit
 
 Meine Gruppe hat es leider nicht geschafft mitzuhalten und mit mir zu kommunizieren. Wir haben die Anforderungen unterschätzt und kamen nicht mehr hinterher.
 
 
-## Arbeitsmatrix
+###  Arbeitsmatrix
 
 |Aufgabe|Elif Zehra Kilic|Baris Kabacali|Sebastian Kind|
 |-----|-----|-----|-----|
@@ -125,10 +149,10 @@ Meine Gruppe hat es leider nicht geschafft mitzuhalten und mit mir zu kommunizie
 * Beschreibung der Funktionalität ggf. Anwendungslogik (funktion ist suche nach make up produkten und bewertungen)
 * Datenstruktur (wie sehen meine punkte aus (id, brand, name, price, description) 
 * Überlegungen zu Datenstruktur ( vllt. wieso ich brand so genannt habe  oder so?!)
-* Beschreibung der Funktionalität die aus Zeitmangel nicht umgesetzt werden konnte
+* Beschreibung der Funktionalität, die aus Zeitmangel nicht umgesetzt werden konnte
 
 Überschrift Dienstnutzer
 * Beschreibung der Funktionalität ggf. Anwendungslogik (vllt. SRP-Analyse)
 * Datenstruktur
 * Asynchron implementierte Teile und die Begründng dazu (ist die Topic Modellierung)
-* Beschreibung der Funktionalität die aus Zeitmangel nicht umgesetzt werden konnte
+* Beschreibung der Funktionalität, die aus Zeitmangel nicht umgesetzt werden konnte
