@@ -142,16 +142,12 @@ Meine Gruppe hat es leider nicht geschafft mitzuhalten und mit mir zu kommunizie
 
 
 
-## was fehlt noch:
-Überschrift Dienstgeber
-* Überlegung zur Definition der Ressourcen (wieso habe ich die Sachen so genannt)
-* Alternativen die betrachten worden sind (zb war vorher Bewertung, jetzt Rezension)
-* Beschreibung der Funktionalität ggf. Anwendungslogik (funktion ist suche nach make up produkten und bewertungen)
+### was fehlt noch:
+**Überschrift Dienstgeber**
 * Datenstruktur (wie sehen meine punkte aus (id, brand, name, price, description) 
 * Überlegungen zu Datenstruktur ( vllt. wieso ich brand so genannt habe  oder so?!)
-* Beschreibung der Funktionalität, die aus Zeitmangel nicht umgesetzt werden konnte
 
-Überschrift Dienstnutzer
+**Überschrift Dienstnutzer**
 * Beschreibung der Funktionalität ggf. Anwendungslogik (vllt. SRP-Analyse)
 * Datenstruktur
 * Asynchron implementierte Teile und die Begründng dazu (ist die Topic Modellierung)
