@@ -12,6 +12,10 @@ Im Modul "Web-basierte Anwendung 2: Verteilte Systeme" bestand zu Beginn eine Gr
 **Lösungsansatz:** In der Applikation findet sie Rezensionen zu allen Beauty-Produkten. Dort kann sie die gewünschten Beauty-Produkte aufrufen und ihre Rezensionen durchlesen. Frauen und Männer schreiben dort ihre Erfahrungen zu den jeweiligen Artikeln. Durch diese Stellungnahmen kann Sarah sich ein Bild verschaffen und danach entscheiden.
 
 
+### Projektbegründung
+
+MAC, Beverly Hills, NAKED, NYX Cosmetics, red Cherry und und und. Bei so vielen verschiedenen Marken, Concealern, Foundations und Lippenstiften verliert man den Überblick. Welche sind ihren Preis wert? Welche sind am beliebtesten und vor allem wieso? Diese Frage stellen sich so viele Beauty-User. Um nicht einen zu starken/leichten Highlighter zu benutzen gibt es die "Rezension MakeUp". Die Vorteile der Erfahrungen von anderen User ziehen und so viel Zeit, Geld, Geduld und peinliche Auftritte sparen. 
+
 
 
 # SRP-Analyse (Single Responsibility Principle Analyse)
