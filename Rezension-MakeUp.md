@@ -98,15 +98,25 @@ kommt...
 |Fall 1|Rezensionen suchen|
 |-----|-----|
 |actor|Benutzer|
-|main flow|1. Der Benutzer klickt hierfür auf das dafür vorgesehene Suchfeld 1. Der Benutzer gibt den Namen oder falls vorhanden die ID des gesuchten Artikels ein 1. Der Benutzer findet, falls Rezensionen geschrieben wurden, alle Rezensionen zum Artikel|
+|main flow|1. Der Benutzer klickt hierfür auf das dafür vorgesehene Suchfeld 2. Der Benutzer gibt den Namen oder falls vorhanden die ID des gesuchten Artikels ein 3. Der Benutzer findet, falls Rezensionen geschrieben wurden, alle Rezensionen zum Artikel|
 |End|Rezensionen suchen|
 
+|Fall 2|Rezension schreiben|
+|-----|-----|
+|actor|Benutzer|
+|main flow|1. Der Benutzer hat den Artikel geöffnet, für den er eine Rezension schreiben will 2. Der Benutzer klickt auf das dafür vorgesehene Feld, um eine Rezension zu schreiben 3. Der Benutzer schreibt eine Rezension 4. Der Benutzer klickt auf "Rezension veröffentlichen" auf dem dafür vorgesehenen Feld|
+|postcondition|Rezension wurde veröffentlicht|
+|End|Rezension schreiben|
 
-**Fall 2:** Rezension für einen Lippenstift schreiben
-kommt...
 
-**Fall 3:** Rezensionen sortieren nach z.B. Beste Bewertung
-kommt...
+|Fall 3|Rezension löschen|
+|-----|-----|
+|actor|keine Vorbedingung|
+|main flow|1. Der Artikel und die Rezensionen sind geöffnet 2. Ein Klick vom Benutzer auf die Rezension, die er selbst veröffentlicht hat 3. Beim Klick auf die Rezension erscheint ein Feld mit "Rezension löschen?" 4. Der Benutzer klickt auf "Rezension löschen" auf dem dafür vorgesehenen Feld|
+|alternative flow| Der Artikel und die Rezensionen sind geöffnet 2. Ein Klick vom Inhaber der Applikation auf eine beliebige Rezension 3. Beim Klick auf die beliebige Rezension erscheint ein Feld mit "Rezension löschen?" 4. Der Benutzer klickt auf "Rezension löschen" auf dem dafür vorgesehenen Feld
+|deletecondition|Rezension wurde gelöscht|
+|End|Rezension löschen|
+
 
 
 
