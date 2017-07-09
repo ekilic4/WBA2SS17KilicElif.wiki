@@ -26,6 +26,7 @@
 
 # REST-Spezifikation
 
+### Ressourcen-Modellierung
 
 |Ressource|HTTP-Methode|Semantik|Content-Type (req)|Content-Type (res)|HTTP-Status Code|
 |-----|-----|-----|-----|-----|-----|
@@ -39,7 +40,7 @@
 |/products/:id/reviews/:revid|PUT|aktualisiert die Rezension für ein bestimmtes Produkt|application/json|application/json|OK 200 Bad request 400|
 |/products/:id/reviews/:revid|DELETE|löscht eine Rezension eines bestimmten Produktes|application/json|application/json|OK 200; N. f. 404|
 
-**HTTP Statuscodes**
+### HTTP Statuscodes
 
 |Statuscode|Bedingung|
 |-----|-----|
