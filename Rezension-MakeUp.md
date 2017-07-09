@@ -96,17 +96,20 @@ Zu Beginn des Moduls war ich auf der Suche nach einem Team, da meine bisherigen 
 
 ## Irrwege
 
-was haben wir alles falsch gemacht, was ist bei mir schief gelaufen..
+Angefangen mit der fehlgeschlagenen Kommunikation in der Gruppe, kamen die ganzen anderen Probleme. Zeitdruck, Nicht-erledigen-können der Aufgaben und Anforderungen. Vieles lief leider schief. 
+Nachdem ich alleine weiter gemacht habe, ist das größte Problem natürlich die Zeit und das Maß an Umfang. Schwierig war es für mich alles allein noch einmal durchzugehen und nachzuarbeiten, alles wieder ermitteln zu müssen.
 
 
 ##kritische Reflexion - Erreichen und Nicht-Erreichen in einem Fazit
 
-das und das haben wir geschafft, das und das haben wir nicht geschafft
+Meine Gruppe hat es leider nicht geschafft mitzuhalten und mit mir zu kommunizieren. Wir haben die Anforderungen unterschätzt und kamen nicht mehr hinterher.
 
 
 ## Arbeitsmatrix
 
-meine gruppe nennen mit matrix prozentual und dann bei mir allein wieter machen.
+|Aufgabe|Elif Zehra Kilic|Baris Kabacali|Sebastian Kind|
+|-----|-----|-----|-----|
+|Ressourcen-Modellierung|
 
 
 
