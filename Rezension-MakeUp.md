@@ -39,6 +39,16 @@
 |/products/:id/reviews/:revid|PUT|aktualisiert die Rezension für ein bestimmtes Produkt|application/json|application/json|OK 200 Bad request 400|
 |/products/:id/reviews/:revid|DELETE|löscht eine Rezension eines bestimmten Produktes|application/json|application/json|OK 200; N. f. 404|
 
+**HTTP Statuscodes**
+|Statuscode|Bedingung|
+|----|----|
+|200 OK|Anfrage wurde erfolgreich bearbeitet|
+|201 Created|Anfrage wurde erfolgreich bearbeitet, die angeforderte Ressource wurde erstellt|
+|400 Bad request|Die Anfrage-Nachricht war fehlerhaft aufgebaut|
+|404 Not found|Die angeforderte Ressource wurde nicht gefunden|
+|500 Internal Server Error| Dies ist ein "Sammel-Statuscode" für unerwartete Serverfehler|
+
+
 
 # Externer Webservice
 
