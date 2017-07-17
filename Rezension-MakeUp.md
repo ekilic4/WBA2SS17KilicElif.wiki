@@ -185,7 +185,7 @@ Meiner Meinung nach habe ich innerhalb kürzester Zeit sehr vieles gut umsetzen 
 
 |Aufgabe|Elif Zehra Kilic|Baris Kabacali|Sebastian Kind|
 |-----|-----|-----|-----|
-|Projekt-Idee Logistik|0%|50%|50%|
+|Projekt-Idee Logistik|15%|45%|40%|
 |Exposé|0%|50%|50%|
 |API-Analyse|0%|50%|50%|
 |Ressourcen-Modellierung|33,33%|33,33%|33,33%|
@@ -200,6 +200,5 @@ Meiner Meinung nach habe ich innerhalb kürzester Zeit sehr vieles gut umsetzen 
 * Überlegungen zu Datenstruktur ( vllt. wieso ich brand so genannt habe  oder so?!)
 
 **Überschrift Dienstnutzer**
-* Beschreibung der Funktionalität ggf. Anwendungslogik (vllt. SRP-Analyse)
 * Datenstruktur
-* Asynchron implementierte Teile und die Begründng dazu (ist die Topic Modellierung)
+* Asynchron implementierte Teile und die Begründung dazu (ist die Topic Modellierung)
