@@ -190,15 +190,3 @@ Meiner Meinung nach habe ich innerhalb kürzester Zeit sehr vieles gut umsetzen 
 |API-Analyse|0%|50%|50%|
 |Ressourcen-Modellierung|33,33%|33,33%|33,33%|
 |Alles was mit "Rezension MakeUp" zu tun hat|100%|0%|0%|
-
-
-
-
-### was fehlt noch:
-**Überschrift Dienstgeber**
-* Datenstruktur (wie sehen meine punkte aus (id, brand, name, price, description) 
-* Überlegungen zu Datenstruktur ( vllt. wieso ich brand so genannt habe  oder so?!)
-
-**Überschrift Dienstnutzer**
-* Datenstruktur
-* Asynchron implementierte Teile und die Begründung dazu (ist die Topic Modellierung)
