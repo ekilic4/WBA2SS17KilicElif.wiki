@@ -88,7 +88,7 @@ https://picload.org/view/rpldlclw/poc.png.html
 # Topic Modellierung
 
 
-kommt...
+In meiner Rezension ist meine Topic die /message. Darauf wird gepubt und gesubt.
 
 
 
@@ -155,7 +155,9 @@ Der Dienstnutzer kann MakeUp-Produkte aufrufen und deren Rezensionen lesen, fall
 
 Alle gewollten Funktionen, die in kurzer Zeit von einer einzelnen Person umgesetzt werden wollten, wurden auch umgesetzt.
 
+### Asynchrone Kommunikation
 
+Dem Benutzer der Anwendung wird mitgeteilt, dass eine neue Rezension erstellt wurde und zu welchem Produkt sie erstellt wurde. Heißt, während der Nutzung und Anschauung eines Produktes zu z.B. einem Maskara wird dem Dienstnutzer mitgeteilt, dass eine neue Rezension gestellt wurde.
 
 
 
