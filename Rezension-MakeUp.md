@@ -43,12 +43,12 @@ MAC, Beverly Hills, NAKED, NYX Cosmetics, red Cherry und und und. Bei so vielen 
 |/products|GET|listet alle Produkte|application/json|application/json|OK 200 InternalError 500|
 |/products|POST|erstellt neues Produkt|application/json|application/json|CREATED 201 Bad request 400|
 |/products/:id|GET|listet ein bestimmtes Produkt auf|application/json|application/json|OK 200 Not found 404|
-|/products/:id/reviews|GET|listet Rezensionen eines bestimmten Produktes auf|application/json|application/json|OK 200 Not found 404|
-|/products/:id/reviews|POST|erstellt die Rezension für ein bestimmtes Produkt|application/json|application/json|CREATED 201 Bad request 400|
-|/products/:id/reviews|DELETE|löscht alle Rezension für ein bestimmtes Produkt|application/json|application/json|OK 200 Not found 404|
-|/products/:id/reviews/:revid|GET|listet eine Rezension für ein bestimmtes Produkt|application/json|application/json|OK 200 Not found 404|
-|/products/:id/reviews/:revid|PUT|aktualisiert die Rezension für ein bestimmtes Produkt|application/json|application/json|OK 200 Bad request 400|
-|/products/:id/reviews/:revid|DELETE|löscht eine Rezension eines bestimmten Produktes|application/json|application/json|OK 200; N. f. 404|
+|/reviews|GET|listet Rezensionen eines bestimmten Produktes auf|application/json|application/json|OK 200 Not found 404|
+|/reviews|POST|erstellt die Rezension für ein bestimmtes Produkt|application/json|application/json|CREATED 201 Bad request 400|
+|/reviews|DELETE|löscht alle Rezension für ein bestimmtes Produkt|application/json|application/json|OK 200 Not found 404|
+|/reviews/:revid|GET|listet eine Rezension für ein bestimmtes Produkt|application/json|application/json|OK 200 Not found 404|
+|/reviews/:revid|PUT|aktualisiert die Rezension für ein bestimmtes Produkt|application/json|application/json|OK 200 Bad request 400|
+|/reviews/:revid|DELETE|löscht eine Rezension eines bestimmten Produktes|application/json|application/json|OK 200; N. f. 404|
 
 ### HTTP Statuscodes
 
