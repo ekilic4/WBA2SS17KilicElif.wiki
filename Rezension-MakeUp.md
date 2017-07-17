@@ -137,12 +137,25 @@ kommt...
 
 ### Beschreibung der Funktionalität ggf. Anwendungslogik
 
-Die Funktion ist die Suche Nach MakeUp-Produkten, die bereits genutzt und bewertet wurden. Viele Frauen wissen nicht, welches z.B. MakeUp denn wirklich gut ist bei so vielen verschiedenen Marken. Da vertrauen sie auf die Erfahrungen und Rezensionen anderer Frauen.
+Die Funktionalität ist die Suche Nach MakeUp-Produkten, die bereits genutzt und bewertet wurden. Viele Frauen wissen nicht, welches z.B. MakeUp denn wirklich gut ist bei so vielen verschiedenen Marken. Da vertrauen sie auf die Erfahrungen und Rezensionen anderer Frauen.
+Die Anwendungslogik ist, dass die Dienstnutzer die Produkte von 1 bis 5 bewerten können, wobei 5 als beste Bewertung gilt. Der Server kann dann anhand der Produkt-ID alle Bewertungen summieren und die durchschnittliche Bewertung ausgeben. Diese werden in einer Liste als best-bewertet aufgelistet.
+Der Dienstgeber, kann neue Produkte erstellen und löschen. Er kann auch eine oder alle Rezensionen von einem oder allen Produkten löschen.
 
 ### Beschreibung der Funktionalität, die aus Zeitmangel nicht umgesetzt werden konnte
 
-Die Funktionen wie z.B. das Anlegen oder Löschen neuer Produkte konnte aus Zeitmangel nicht umgesetzt werden.
-Diese Funktion ist aber nicht unbedingt notwendig, da genügend Produkte enthalten sind.
+Alle gewollten Funktionen, die in kurzer Zeit von einer einzelnen Person umgesetzt werden wollten, wurden auch umgesetzt.
+
+### Beschreibung der Funktionalität ggf. Anwendungslogik
+Der Dienstnutzer kann MakeUp-Produkte aufrufen und deren Rezensionen lesen, falls vorhanden. Desweiteren kann er Rezensionen schreiben und die selbst geschriebenen auch löschen. Er kann sich auch eine Liste anzeigen lassen, die die best-bewerteten MakeUp-Produkte auflistet. 
+
+
+# Dienstnutzer
+
+### Beschreibung der Funktionalität, die aus Zeitmangel nicht umgesetzt werden konnte
+
+Alle gewollten Funktionen, die in kurzer Zeit von einer einzelnen Person umgesetzt werden wollten, wurden auch umgesetzt.
+
+
 
 
 
@@ -159,11 +172,13 @@ Zu Beginn des Moduls war ich auf der Suche nach einem Team, da meine bisherigen 
 
 Angefangen mit der fehlgeschlagenen Kommunikation in der Gruppe, kamen die ganzen anderen Probleme. Zeitdruck, Nicht-erledigen-können der Aufgaben und Anforderungen. Vieles lief leider schief. 
 Nachdem ich alleine weiter gemacht habe, ist das größte Problem natürlich die Zeit und das Maß an Umfang. Schwierig war es für mich alles allein noch einmal durchzugehen und nachzuarbeiten, alles wieder ermitteln zu müssen.
+Weitere Irrwege in meinem Projekt waren unter Anderem die Anwendungslogik und die asynchrone Kommunikation.
 
 
 ### kritische Reflexion - Erreichen und Nicht-Erreichen in einem Fazit
 
 Meine Gruppe hat es leider nicht geschafft mitzuhalten und mit mir zu kommunizieren. Wir haben die Anforderungen unterschätzt und kamen nicht mehr hinterher.
+Meiner Meinung nach habe ich innerhalb kürzester Zeit sehr vieles gut umsetzen können. Erreicht habe ich weit mehr als ich mir erhofft habe.
 
 
 ###  Arbeitsmatrix
@@ -188,4 +203,3 @@ Meine Gruppe hat es leider nicht geschafft mitzuhalten und mit mir zu kommunizie
 * Beschreibung der Funktionalität ggf. Anwendungslogik (vllt. SRP-Analyse)
 * Datenstruktur
 * Asynchron implementierte Teile und die Begründng dazu (ist die Topic Modellierung)
-* Beschreibung der Funktionalität, die aus Zeitmangel nicht umgesetzt werden konnte
